@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Para Você 💖</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(135deg,#ffd6e7,#ffeef5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.slide{
+    display:none;
+    text-align:center;
+    padding:40px;
+    max-width:700px;
+}
+
+.active{
+    display:block;
+    animation:fade 1s ease;
+}
+
+button{
+    position:fixed;
+    bottom:20px;
+    padding:12px 20px;
+    border:none;
+    border-radius:20px;
+    background:#ff6fa5;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+@keyframes fade{
+    from{opacity:0; transform:scale(0.9);}
+    to{opacity:1; transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="slide active">
+    <h1>motivo pq vc é bnt 💖</h1>
+    <p> pra vc para de falar q vc é feia i tambem eu vou falar mais coisas ✨</p>
+</div>
+
+<div class="slide">
+    <h1>motivo numero 1 💖</h1>
+    <p>Você é linda, muito mesmo.
+E não é só pela aparência, mas por tudo o que você é e transmite.
+
+Você não precisa mudar nada pra ser aceita ou reconhecida.
+A sua beleza já existe do jeito que você é, de forma natural.
+
+E você não pode deixar que opiniões ou atitudes de outras pessoas te façam duvidar disso.
+Nem todo mundo vai saber enxergar o seu valor, mas isso não muda quem você é.
+
+Você não precisa se abalar por quem não consegue ver sua beleza.
+O que importa é você se enxergar com mais carinho e perceber o quanto é especial.
+
+Segue sendo você, sem se diminuir por ninguém.
+Porque a sua essência já é bonita por si só.</p>
+</div>
+
+<div class="slide">
+    <h1>motivo numero 2 🌸</h1>
+    <p>para de falar que voce é feia porque voce é muito linda mesmo muito eu fico ate sem jeito como uma pessoa linda como vc gosta de mim porque voce é gata continua eu fico ate meio perdido tentando entender como alguem tao incrivel pode gostar de mim do jeito que voce gosta
+
+voce é gata demais e nao é so por fora nao é tudo em voce seu jeito seu olhar sua forma de falar comigo tudo em voce me deixa bobo parece que eu fico sem reação quando penso em voce
+
+eu gosto tanto de voce que as vezes eu nem sei explicar direito eu so sinto e sinto muito e tudo que vem de voce me faz bem de um jeito que eu nunca senti antes
+
+com voce eu me sinto em paz como se tudo fizesse sentido como se eu tivesse encontrado algo que eu nem sabia que estava procurando.</p>
+</div>
+
+<div class="slide">
+    <h1>porque voce importante pra mim 💖</h1>
+    <p></p>
+</div>
+
+<div class="slide">
+    <h1>motivo numero 1 ✨</h1>
+    <p>eu poderia passar horas tentando explicar o quanto você é importante pra mim mas ainda assim sentiria que nenhuma palavra seria suficiente porque você não é só minha namorada você virou uma das partes mais bonitas da minha vida
+
+eu amo cada detalhe seu desde o seu sorriso até o jeito como você consegue me acalmar sem nem perceber tem algo em você que me traz paz mesmo quando a minha mente está um caos
+
+sinceramente depois que você chegou tudo ficou diferente mais leve mais bonito e mais verdadeiro entre bilhões de pessoas no mundo foi você que o meu coração escolheu amar
+
+e todos os dias eu agradeço por ter alguém tão incrível ao meu lado
+
+humanos escrevem cartas músicas e promessas tentando resumir esse sentimento mas no fim o amor continua sendo esse desastre bonito onde uma pessoa vira lar dentro da outra
+
+nunca imaginei que amaria de forma tão intensa e incondicionalmente você me mostrou um amor que eu não conhecia um amor que independe completamente da opinião de qualquer outra pessoa como se o mundo fosse habitado apenas por nós dois
+
+é um amor que não enxerga defeitos e todas as características viram apenas peculiaridades tudo é tão forte e vivo que às vezes sinto como se o ar que eu respiro dependesse da sua presença tudo que vem de você me faz bem é algo tão especial e incrível que às vezes me belisco para ter certeza de que realmente estou vivendo tudo isso
+
+você me tirou de um poço profundo onde só existiam tristeza e mágoas com você conheci a verdadeira felicidade entendi o sentido da vida e me despedi da dor e da ansiedade
+
+você é meu amor incondicional personificado que me traz afeto alegria e muita tranquilidade.</p>
+</div>
+
+<div class="slide">
+    <h1>motivo Final 💖</h1>
+    <p>eu poderia passar horas tentando explicar o quanto você é importante pra mim mas ainda assim sentiria que nenhuma palavra seria suficiente porque você não é só a pessoa que eu amo você virou uma das partes mais bonitas da minha vida 
+
+
+
+eu amo cada detalhe seu desde ver vc falando que ta feliz até o jeito como você consegue me acalmar sem nem perceber tem algo em você que me traz paz mesmo quando a minha mente está um caos 
+
+
+
+sinceramente depois que você chegou tudo ficou diferente mais leve mais bonito e mais verdadeiro entre bilhões de pessoas no mundo foi você que o meu coração escolheu amar
+
+
+
+e todos os dias eu agradeço por ter alguém tão incrível ao meu lado
+
+
+
+humanos escrevem cartas músicas e promessas tentando resumir esse sentimento mas no fim o amor continua sendo esse desastre bonito onde uma pessoa vira lar dentro da outra 🌸</p>
+</div>
+
+<button onclick="nextSlide()">Próximo ➜</button>
+
+<script>
+let index = 0;
+let slides = document.querySelectorAll(".slide");
+
+function nextSlide(){
+    slides[index].classList.remove("active");
+    index++;
+
+    if(index >= slides.length){
+        index = 0;
+    }
+
+    slides[index].classList.add("active");
+}
+</script>
+
+</body>
+</html>
